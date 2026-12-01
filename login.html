@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Northstar Demo Bank - Personal Netbanking</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+.main-container {
+    display: flex;
+    width: 850px;
+    max-width: 100%;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+}
+
+
+.info-panel {
+    flex: 1;
+    background: #17365d;
+    color: white;
+    padding: 45px 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.info-panel h1 {
+    font-size: 29px;
+    margin-bottom: 15px;
+}
+
+.info-panel h2 {
+    font-size: 19px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.info-panel p {
+    line-height: 1.7;
+    font-size: 14px;
+    color: #e0e8f2;
+}
+
+.info-panel ul {
+    padding-left: 20px;
+    line-height: 2;
+    font-size: 14px;
+}
+
+
+.login-panel {
+    flex: 1;
+    padding: 40px 35px;
+}
+
+.login-panel h2 {
+    text-align: center;
+    color: #17365d;
+    margin-bottom: 10px;
+}
+
+.notice {
+    text-align: center;
+    color: #b45309;
+    background: #fff7ed;
+    padding: 10px;
+    font-size: 12px;
+    border-radius: 5px;
+    margin: 20px 0;
+}
+
+label {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 14px;
+    color: #333;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    background: #17365d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #24558b;
+}
+
+.footer {
+    text-align: center;
+    color: #888;
+    font-size: 11px;
+    margin-top: 25px;
+}
+
+@media (max-width: 650px) {
+    .main-container {
+        flex-direction: column;
+    }
+
+    .info-panel {
+        padding: 30px;
+    }
+
+    .login-panel {
+        padding: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="main-container">
+
+    <div class="info-panel">
+
+        <h1>Northstar Demo Bank</h1>
+
+        <h2>Personal Netbanking</h2>
+
+        <p>
+            Welcome to Northstar Demo Bank's personal
+            netbanking training portal.
+        </p>
+
+        <p>
+            Explore a demonstration of a typical online
+            banking experience in a safe training environment.
+        </p>
+
+        <ul>
+            <li>Convenient online banking experience</li>
+            <li>Simple account access interface</li>
+            <li>Designed for demonstration purposes</li>
+        </ul>
+
+        <p>
+            This is a fictional banking interface.
+            No real banking services are provided.
+        </p>
+
+    </div>
+
+    <div class="login-panel">
+
+        <h2>Customer Login</h2>
+
+        <div class="notice">
+            Demo site for training purposes only
+        </div>
+        
+        
+              <form action="#" method="post">
+
+            <label for="username">Username</label>
+
+            <input
+                type="text"
+                id="username"
+                name="username"
+                placeholder="Enter username"
+                autocomplete="off"
+                required
+            >
+
+            <label for="password">Password</label>
+
+            <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Enter password"
+                autocomplete="off"
+                required
+            >
+
+            <button type="submit">Login</button>
+
+        </form>
+
+        <div class="footer">
+            Northstar Demo Bank<br>
+            Training Environment Only
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
